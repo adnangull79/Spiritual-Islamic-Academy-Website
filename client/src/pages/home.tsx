@@ -23,6 +23,7 @@ import {
   Instagram,
   Facebook
 } from 'lucide-react';
+import logoImage from '@assets/logo no bc_1754120869495.png';
 
 const heroImages = [
   {
@@ -61,11 +62,11 @@ const Navigation = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="flex justify-between items-center h-16">
         <div className="flex items-center space-x-4">
-          <div className="w-12 h-12 bg-islamic-green/20 border-2 border-islamic-green rounded-lg flex items-center justify-center">
-            <Church className="text-islamic-green text-xl" />
+          <div className="w-12 h-12 flex items-center justify-center">
+            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-12 h-12 object-contain" />
           </div>
           <div>
-            <h1 className="text-xl md:text-2xl font-bold text-islamic-green glow-text">
+            <h1 className="text-xl md:text-2xl font-bold text-islamic-green">
               The Spiritual Islamic Academy
             </h1>
             <p className="text-xs text-islamic-gold">Excellence in Islamic Education</p>
@@ -76,7 +77,7 @@ const Navigation = () => (
           <Button
             asChild
             size="sm"
-            className="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text"
+            className="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110"
           >
             <a href="https://wa.me/923344959644" target="_blank" rel="noopener noreferrer">
               <MessageSquareShare className="w-5 h-5" />
@@ -85,7 +86,7 @@ const Navigation = () => (
           <Button
             asChild
             size="sm"
-            className="bg-pink-600 hover:bg-pink-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text"
+            className="bg-pink-600 hover:bg-pink-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110"
           >
             <a href="https://www.instagram.com/spiritualislamicacademy/" target="_blank" rel="noopener noreferrer">
               <Instagram className="w-5 h-5" />
@@ -94,7 +95,7 @@ const Navigation = () => (
           <Button
             asChild
             size="sm"
-            className="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text"
+            className="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110"
           >
             <a href="https://www.facebook.com/spiritualislamicacademy/" target="_blank" rel="noopener noreferrer">
               <Facebook className="w-5 h-5" />
@@ -137,10 +138,10 @@ const HeroCarousel = () => {
       
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-islamic-green glow-text animate-glow">
+          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-islamic-green animate-glow">
             Learn Qur'an Online
           </h2>
-          <p className="text-xl md:text-2xl mb-8 text-islamic-gold glow-text">
+          <p className="text-xl md:text-2xl mb-8 text-islamic-gold">
             Expert Islamic Education • 24/7 Flexible Schedule • Male & Female Teachers
           </p>
           <p className="text-lg md:text-xl mb-12 text-gray-200 max-w-3xl mx-auto leading-relaxed">
@@ -149,7 +150,7 @@ const HeroCarousel = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 glow-text shadow-lg">
+            <Button className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
               <Play className="mr-2 h-5 w-5" />
               Start Learning Today
             </Button>
@@ -173,7 +174,7 @@ const AboutSection = () => (
   <section className="relative z-10 py-20 bg-islamic-blue-light/50">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="text-center mb-16">
-        <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+        <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
           <Church className="inline mr-4" />
           About Our Academy
         </h3>
@@ -187,19 +188,19 @@ const AboutSection = () => (
           
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">1000+</div>
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">1000+</div>
               <div className="text-islamic-gold">Happy Students</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">50+</div>
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">50+</div>
               <div className="text-islamic-gold">Expert Teachers</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">24/7</div>
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">24/7</div>
               <div className="text-islamic-gold">Available Support</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">5+</div>
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">5+</div>
               <div className="text-islamic-gold">Years Experience</div>
             </div>
           </div>
@@ -247,7 +248,7 @@ const ServicesSection = () => {
     <section className="relative z-10 py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+          <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
             <BookOpen className="inline mr-4" />
             Our Services
           </h3>
@@ -311,7 +312,7 @@ const ContactSection = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
-            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
               <Mail className="inline mr-4" />
               Contact Us
             </h3>
@@ -375,7 +376,7 @@ const ContactSection = () => {
                 <Button
                   type="submit"
                   disabled={isSubmitting}
-                  className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 glow-text shadow-lg"
+                  className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
                 >
                   {isSubmitting ? (
                     <>
@@ -428,8 +429,8 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
         <div className="text-center md:text-left">
           <div className="flex items-center justify-center md:justify-start space-x-3 mb-4">
-            <div className="w-10 h-10 bg-islamic-green/20 border border-islamic-green rounded-lg flex items-center justify-center">
-              <Church className="text-islamic-green" />
+            <div className="w-10 h-10 flex items-center justify-center">
+              <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-10 h-10 object-contain" />
             </div>
             <h4 className="text-lg font-bold text-islamic-green">
               The Spiritual Islamic Academy
