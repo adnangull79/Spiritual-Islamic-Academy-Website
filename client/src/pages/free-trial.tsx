@@ -11,7 +11,6 @@ import {
   BookOpen
 } from 'lucide-react';
 import logoImage from '@assets/logo no bc_1754120869495.png';
-import backgroundImage from '@assets/a2ed2522-de70-463a-bfb3-f543a555c044_1754122499396.jpg';
 
 const FloatingStars = () => (
   <div className="fixed inset-0 pointer-events-none z-0">
@@ -35,8 +34,8 @@ const Navigation = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="flex justify-between items-center h-16">
         <div className="flex items-center space-x-4">
-          <div className="w-12 h-12 flex items-center justify-center">
-            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-12 h-12 object-contain" />
+          <div className="w-16 h-16 flex items-center justify-center">
+            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-16 h-16 object-contain" />
           </div>
           <div>
             <h1 className="text-xl md:text-2xl font-bold text-islamic-green">
@@ -62,15 +61,9 @@ const Navigation = () => (
 
 export default function FreeTrial() {
   return (
-    <div className="font-cairo bg-islamic-blue text-white overflow-x-hidden min-h-screen">
+    <div className="font-cairo text-white overflow-x-hidden min-h-screen" style={{backgroundColor: 'var(--islamic-dark-green)'}}>
       {/* Background Islamic Pattern */}
-      <div className="fixed inset-0 pointer-events-none z-0">
-        <img 
-          src={backgroundImage} 
-          alt="Islamic Pattern Background" 
-          className="w-full h-full object-cover opacity-90"
-        />
-      </div>
+      <div className="fixed inset-0 islamic-pattern pointer-events-none z-0"></div>
       
       {/* Floating Stars */}
       <FloatingStars />
