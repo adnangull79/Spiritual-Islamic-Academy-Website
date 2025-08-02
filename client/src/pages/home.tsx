@@ -125,7 +125,7 @@ const HeroCarousel = () => {
   }, []);
 
   return (
-    <section className="relative z-10 min-h-screen flex items-center">
+    <section className="relative z-10 min-h-[85vh] flex items-center">
       <div className="absolute inset-0 overflow-hidden">
         <Carousel className="relative w-full h-full">
           <CarouselContent>
@@ -186,9 +186,9 @@ const HeroCarousel = () => {
 };
 
 const AboutSection = () => (
-  <section className="relative z-10 py-20 bg-islamic-blue-light/50">
+  <section className="relative z-10 py-12 bg-islamic-blue-light/50">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="text-center mb-16">
+      <div className="text-center mb-12">
         <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
           <Church className="inline mr-4" />
           About Our Academy
@@ -201,7 +201,7 @@ const AboutSection = () => (
             all from the comfort of home.
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">24/7</div>
               <div className="text-islamic-gold">Available Support</div>
@@ -256,9 +256,9 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="relative z-10 py-20">
+    <section className="relative z-10 py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
+        <div className="text-center mb-10">
           <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
             <BookOpen className="inline mr-4" />
             Our Services
@@ -268,7 +268,7 @@ const ServicesSection = () => {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, index) => (
             <div 
               key={index}
@@ -292,10 +292,10 @@ const ServicesSection = () => {
 };
 
 const ContactSection = () => (
-  <section className="relative z-10 py-20 bg-islamic-blue-light/50">
+  <section className="relative z-10 py-12 bg-islamic-blue-light/50">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <h3 className="text-3xl md:text-4xl font-bold mb-6 text-islamic-green">
             <MessageCircle className="inline mr-4" />
             Contact Us
@@ -364,7 +364,7 @@ const ContactSection = () => (
           </div>
         </div>
         
-        <div className="text-center mt-12">
+        <div className="text-center mt-8">
           <div className="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-6">
             <h4 className="text-lg font-semibold text-islamic-gold mb-2">Available 24/7</h4>
             <p className="text-gray-300">We're here to help you on your Islamic learning journey worldwide, across all time zones</p>
