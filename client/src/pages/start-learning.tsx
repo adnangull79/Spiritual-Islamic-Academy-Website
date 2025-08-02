@@ -30,32 +30,32 @@ const FloatingStars = () => (
 
 const Navigation = () => (
   <nav className="relative z-20 bg-islamic-blue-light/90 backdrop-blur-md border-b border-islamic-green/20">
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div className="flex justify-between items-center h-16">
-        <div className="flex items-center space-x-4">
-          <div className="w-20 h-20 flex items-center justify-center">
-            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-20 h-20 object-contain" />
+    <div className="max-w-7xl mx-auto px-2 sm:px-4 lg:px-8">
+      <div className="flex justify-between items-center h-16 sm:h-18">
+        <div className="flex items-center space-x-2 sm:space-x-4 flex-1 min-w-0">
+          <div className="w-12 h-12 sm:w-16 sm:h-16 lg:w-20 lg:h-20 flex items-center justify-center flex-shrink-0">
+            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-12 h-12 sm:w-16 sm:h-16 lg:w-20 lg:h-20 object-contain" />
           </div>
-          <div>
-            <h1 className="text-xl md:text-2xl font-bold text-islamic-green">
+          <div className="min-w-0 flex-1">
+            <h1 className="text-sm sm:text-lg md:text-xl lg:text-2xl font-bold text-islamic-green truncate">
               The Spiritual Islamic Academy
             </h1>
-            <p className="text-xs text-islamic-gold">Excellence in Islamic Education</p>
+            <p className="text-xs sm:text-sm text-islamic-gold hidden sm:block">Excellence in Islamic Education</p>
           </div>
         </div>
         
-        <div className="flex items-center space-x-3">
+        <div className="flex items-center space-x-1 sm:space-x-2 lg:space-x-3 flex-shrink-0">
           <Button
             asChild
             size="sm"
-            className="bg-islamic-green hover:bg-islamic-green-light text-white px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105"
+            className="bg-islamic-green hover:bg-islamic-green-light text-white px-2 sm:px-3 lg:px-4 py-1 sm:py-2 rounded-lg transition-all duration-300 hover:scale-105 text-xs sm:text-sm"
           >
             <a href="/">Home</a>
           </Button>
           <Button
             asChild
             size="sm"
-            className="bg-islamic-gold hover:bg-islamic-gold-light text-islamic-blue px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105"
+            className="bg-islamic-gold hover:bg-islamic-gold-light text-islamic-blue px-2 sm:px-3 lg:px-4 py-1 sm:py-2 rounded-lg transition-all duration-300 hover:scale-105 text-xs sm:text-sm"
           >
             <a href="/courses">Courses</a>
           </Button>
