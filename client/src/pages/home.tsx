@@ -150,16 +150,24 @@ const HeroCarousel = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-            <Button className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
-              <Play className="mr-2 h-5 w-5" />
-              Start Learning Today
+            <Button 
+              asChild
+              className="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg"
+            >
+              <a href="/start-learning">
+                <Play className="mr-2 h-5 w-5" />
+                Start Learning Today
+              </a>
             </Button>
             <Button 
+              asChild
               variant="outline" 
               className="bg-transparent border-2 border-islamic-gold text-islamic-gold hover:bg-islamic-gold hover:text-islamic-blue px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105"
             >
-              <Phone className="mr-2 h-5 w-5" />
-              Book Free Trial
+              <a href="/free-trial">
+                <Phone className="mr-2 h-5 w-5" />
+                Book Free Trial
+              </a>
             </Button>
           </div>
         </div>
