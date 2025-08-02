@@ -34,8 +34,8 @@ const Navigation = () => (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="flex justify-between items-center h-16">
         <div className="flex items-center space-x-4">
-          <div className="w-16 h-16 flex items-center justify-center">
-            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-16 h-16 object-contain" />
+          <div className="w-20 h-20 flex items-center justify-center">
+            <img src={logoImage} alt="The Spiritual Islamic Academy Logo" className="w-20 h-20 object-contain" />
           </div>
           <div>
             <h1 className="text-xl md:text-2xl font-bold text-islamic-green">
@@ -51,7 +51,14 @@ const Navigation = () => (
             size="sm"
             className="bg-islamic-green hover:bg-islamic-green-light text-white px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105"
           >
-            <a href="/">Back to Home</a>
+            <a href="/">Home</a>
+          </Button>
+          <Button
+            asChild
+            size="sm"
+            className="bg-islamic-gold hover:bg-islamic-gold-light text-islamic-blue px-4 py-2 rounded-lg transition-all duration-300 hover:scale-105"
+          >
+            <a href="/courses">Courses</a>
           </Button>
         </div>
       </div>
@@ -61,7 +68,7 @@ const Navigation = () => (
 
 export default function FreeTrial() {
   return (
-    <div className="font-cairo text-white overflow-x-hidden min-h-screen" style={{backgroundColor: 'var(--islamic-dark-green)'}}>
+    <div className="font-cairo text-white overflow-x-hidden min-h-screen" style={{backgroundColor: 'var(--islamic-dark-blue)'}}>
       {/* Background Islamic Pattern */}
       <div className="fixed inset-0 islamic-pattern pointer-events-none z-0"></div>
       

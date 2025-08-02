@@ -34,6 +34,8 @@
   --islamic-gold-light: hsl(45, 93%, 57%);
   --islamic-dark-green: hsl(150, 60%, 12%);
   --islamic-dark-green-light: hsl(150, 50%, 18%);
+  --islamic-dark-blue: hsl(220, 80%, 12%);
+  --islamic-dark-blue-light: hsl(220, 70%, 18%);
 }
 
 .dark {
@@ -66,7 +68,7 @@
 
   body {
     @apply font-cairo antialiased text-white overflow-x-hidden;
-    background-color: var(--islamic-dark-green);
+    background-color: var(--islamic-dark-blue);
   }
 }
 
@@ -138,9 +140,9 @@
   .islamic-pattern {
     background: linear-gradient(
       135deg,
-      var(--islamic-dark-green) 0%,
-      var(--islamic-dark-green-light) 50%,
-      var(--islamic-dark-green) 100%
+      var(--islamic-dark-blue) 0%,
+      var(--islamic-dark-blue-light) 50%,
+      var(--islamic-dark-blue) 100%
     );
     background-image: 
       radial-gradient(circle at 25% 25%, rgba(34, 197, 94, 0.08) 0%, transparent 50%),
