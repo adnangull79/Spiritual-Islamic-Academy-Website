@@ -138,8 +138,8 @@ const HeroCarousel = () => {
       
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-islamic-green animate-glow">
-            Learn Qur'an Online
+          <h2 className="text-4xl md:text-6xl font-bold mb-6 text-islamic-green">
+            Learn Islam Online
           </h2>
           <p className="text-xl md:text-2xl mb-8 text-islamic-gold">
             Expert Islamic Education • 24/7 Flexible Schedule • Male & Female Teachers
@@ -186,22 +186,18 @@ const AboutSection = () => (
             all from the comfort of home.
           </p>
           
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">1000+</div>
-              <div className="text-islamic-gold">Happy Students</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">50+</div>
-              <div className="text-islamic-gold">Expert Teachers</div>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
             <div className="text-center">
               <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">24/7</div>
               <div className="text-islamic-gold">Available Support</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">5+</div>
-              <div className="text-islamic-gold">Years Experience</div>
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">Expert</div>
+              <div className="text-islamic-gold">Teachers</div>
+            </div>
+            <div className="text-center">
+              <div className="text-3xl md:text-4xl font-bold text-islamic-green mb-2">Quality</div>
+              <div className="text-islamic-gold">Islamic Education</div>
             </div>
           </div>
         </div>
@@ -234,13 +230,13 @@ const ServicesSection = () => {
     },
     {
       icon: Book,
-      title: "Islamic Knowledge",
+      title: "Basic Islamic Knowledge",
       description: "Comprehensive Islamic studies including Fiqh, Hadith, Islamic history, and moral teachings to build strong Islamic character."
     },
     {
-      icon: Clock,
-      title: "Flexible Schedule",
-      description: "24/7 availability with male and female teachers to accommodate different time zones and busy schedules worldwide."
+      icon: User,
+      title: "One-to-One Sessions",
+      description: "Personalized guidance for Umrah and Hajj preparation, along with detailed education in Fiqh and Masail for deeper understanding."
     }
   ];
 
