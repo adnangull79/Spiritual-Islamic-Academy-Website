@@ -10,6 +10,7 @@ import {
   Users
 } from 'lucide-react';
 import logoImage from '@assets/logo no bc_1754120869495.png';
+import backgroundImage from '@assets/a2ed2522-de70-463a-bfb3-f543a555c044_1754122499396.jpg';
 
 const FloatingStars = () => (
   <div className="fixed inset-0 pointer-events-none z-0">
@@ -62,7 +63,13 @@ export default function StartLearning() {
   return (
     <div className="font-cairo bg-islamic-blue text-white overflow-x-hidden min-h-screen">
       {/* Background Islamic Pattern */}
-      <div className="fixed inset-0 islamic-pattern pointer-events-none z-0"></div>
+      <div className="fixed inset-0 pointer-events-none z-0">
+        <img 
+          src={backgroundImage} 
+          alt="Islamic Pattern Background" 
+          className="w-full h-full object-cover opacity-90"
+        />
+      </div>
       
       {/* Floating Stars */}
       <FloatingStars />

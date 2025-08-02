@@ -133,10 +133,11 @@
   }
   
   .islamic-pattern {
-    background-image: 
-      radial-gradient(circle at 20% 50%, rgba(34, 197, 94, 0.1) 0%, transparent 50%),
-      radial-gradient(circle at 80% 20%, rgba(234, 179, 8, 0.1) 0%, transparent 50%),
-      radial-gradient(circle at 40% 80%, rgba(34, 197, 94, 0.05) 0%, transparent 50%);
+    background-image: url('@assets/a2ed2522-de70-463a-bfb3-f543a555c044_1754122499396.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
   }
   
   .mosque-silhouette {
