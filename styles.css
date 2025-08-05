@@ -915,6 +915,11 @@ body {
   color: #60a5fa;
 }
 
+.email-icon {
+  background: rgba(234, 179, 8, 0.2);
+  color: #facc15;
+}
+
 .contact-icon i {
   width: 2rem;
   height: 2rem;
@@ -934,7 +939,8 @@ body {
 
 .btn-whatsapp-full,
 .btn-instagram-full,
-.btn-facebook-full {
+.btn-facebook-full,
+.btn-email-full {
   width: 100%;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
@@ -968,6 +974,114 @@ body {
 
 .btn-facebook-full:hover {
   background-color: #1d4ed8;
+}
+
+.btn-email-full {
+  background-color: #eab308;
+  color: white;
+}
+
+.btn-email-full:hover {
+  background-color: #ca8a04;
+}
+
+/* Course Page Styles */
+.enroll-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #16a34a;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.enroll-btn:hover {
+  background-color: #15803d;
+  transform: scale(1.05);
+}
+
+.contact-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .contact-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.contact-card-content {
+  background: rgba(38, 69, 113, 0.6);
+  border: 1px solid rgba(34, 197, 94, 0.2);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.contact-card-content:hover {
+  border-color: rgba(34, 197, 94, 0.5);
+  transform: scale(1.05);
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-btn {
+  background-color: #16a34a;
+  color: white;
+}
+
+.whatsapp-btn:hover {
+  background-color: #15803d;
+}
+
+.instagram-btn {
+  background-color: #e91e63;
+  color: white;
+}
+
+.instagram-btn:hover {
+  background-color: #c2185b;
+}
+
+.facebook-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.facebook-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.email-btn {
+  background-color: #eab308;
+  color: white;
+}
+
+.email-btn:hover {
+  background-color: #ca8a04;
 }
 
 .availability-banner {
@@ -1131,6 +1245,11 @@ body {
 
 .social-link.facebook {
   background-color: #2563eb;
+  color: white;
+}
+
+.social-link.email {
+  background-color: #eab308;
   color: white;
 }
 
