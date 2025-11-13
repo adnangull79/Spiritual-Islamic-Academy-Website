@@ -1,0 +1,536 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Spiritual Islamic Academy - Online Qur'an Learning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        'islamic-blue': '#0F1B3C',
+                        'islamic-blue-light': '#1A2B5C',
+                        'islamic-green': '#22C55E',
+                        'islamic-green-light': '#4ADE80',
+                        'islamic-gold': '#EAB308',
+                        'islamic-gold-light': '#F59E0B',
+                    },
+                    animation: {
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'float': 'float 3s ease-in-out infinite',
+                        'slide': 'slide 20s linear infinite',
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%': { textShadow: '0 0 5px currentColor, 0 0 10px currentColor, 0 0 15px currentColor' },
+                            '100%': { textShadow: '0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        slide: {
+                            '0%': { transform: 'translateX(0)' },
+                            '100%': { transform: 'translateX(-100%)' }
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        .glow-text {
+            text-shadow: 0 0 10px currentColor, 0 0 20px currentColor, 0 0 30px currentColor;
+        }
+        .islamic-pattern {
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(34, 197, 94, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(234, 179, 8, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(34, 197, 94, 0.05) 0%, transparent 50%);
+        }
+        .mosque-silhouette {
+            background: linear-gradient(to bottom, transparent 0%, rgba(15, 27, 60, 0.3) 100%);
+        }
+    </style>
+</head>
+<body class="font-cairo bg-islamic-blue text-white overflow-x-hidden">
+    <!-- Background Islamic Pattern -->
+    <div class="fixed inset-0 islamic-pattern pointer-events-none z-0"></div>
+    
+    <!-- Floating Stars -->
+    <div class="fixed inset-0 pointer-events-none z-0">
+        <div class="absolute top-20 left-10 text-islamic-gold animate-float">
+            <i class="fas fa-star text-sm opacity-60"></i>
+        </div>
+        <div class="absolute top-40 right-20 text-islamic-green animate-float" style="animation-delay: 1s;">
+            <i class="fas fa-star text-xs opacity-40"></i>
+        </div>
+        <div class="absolute top-60 left-1/4 text-islamic-gold animate-float" style="animation-delay: 2s;">
+            <i class="fas fa-star text-sm opacity-50"></i>
+        </div>
+        <div class="absolute bottom-40 right-10 text-islamic-green animate-float" style="animation-delay: 1.5s;">
+            <i class="fas fa-star text-xs opacity-60"></i>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <!-- @COMPONENT: Navigation [responsive header with logo and social links] -->
+    <nav class="relative z-20 bg-islamic-blue-light/90 backdrop-blur-md border-b border-islamic-green/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-4">
+                    <!-- Placeholder Logo -->
+                    <div class="w-12 h-12 bg-islamic-green/20 border-2 border-islamic-green rounded-lg flex items-center justify-center">
+                        <i class="fas fa-mosque text-islamic-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-bold text-islamic-green glow-text">
+                            The Spiritual Islamic Academy
+                        </h1>
+                        <p class="text-xs text-islamic-gold">Excellence in Islamic Education</p>
+                    </div>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex items-center space-x-3">
+                    <a href="https://wa.me/923344959644" target="_blank" 
+                       class="bg-green-600 hover:bg-green-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                    </a>
+                    <a href="https://www.instagram.com/spiritualislamicacademy/" target="_blank"
+                       class="bg-pink-600 hover:bg-pink-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text">
+                        <i class="fab fa-instagram text-lg"></i>
+                    </a>
+                    <a href="https://www.facebook.com/spiritualislamicacademy/" target="_blank"
+                       class="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-full transition-all duration-300 hover:scale-110 glow-text">
+                        <i class="fab fa-facebook text-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- Hero Section with Carousel -->
+    <!-- @COMPONENT: HeroCarousel [rotating images with overlay content] -->
+    <section class="relative z-10 min-h-screen flex items-center">
+        <div class="absolute inset-0 overflow-hidden">
+            <!-- Carousel Container -->
+            <div id="heroCarousel" class="relative w-full h-full">
+                <!-- Slide 1 -->
+                <!-- Young Muslim girl learning Quran on tablet with focused expression -->
+                <div class="carousel-slide absolute inset-0 opacity-100 transition-opacity duration-1000">
+                    <img src="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080" 
+                         alt="Muslim girl learning Quran online" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-islamic-blue/70"></div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <!-- Muslim boy studying Quran with laptop and traditional Islamic books -->
+                <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080" 
+                         alt="Muslim boy studying Quran online" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-islamic-blue/70"></div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <!-- Group of Muslim children learning together with digital devices -->
+                <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080" 
+                         alt="Muslim children learning Quran together" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-islamic-blue/70"></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 text-islamic-green glow-text animate-glow">
+                    Learn Qur'an Online
+                </h2>
+                <p class="text-xl md:text-2xl mb-8 text-islamic-gold glow-text">
+                    Expert Islamic Education • 24/7 Flexible Schedule • Male & Female Teachers
+                </p>
+                <p class="text-lg md:text-xl mb-12 text-gray-200 max-w-3xl mx-auto leading-relaxed">
+                    Join thousands of students worldwide in mastering the Holy Qur'an with proper Tajweed, 
+                    memorization, and Islamic knowledge from the comfort of your home.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button class="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 glow-text shadow-lg">
+                        <i class="fas fa-play mr-2"></i>
+                        Start Learning Today
+                    </button>
+                    <button class="bg-transparent border-2 border-islamic-gold text-islamic-gold hover:bg-islamic-gold hover:text-islamic-blue px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105">
+                        <i class="fas fa-phone mr-2"></i>
+                        Book Free Trial
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mosque Silhouette -->
+        <div class="absolute bottom-0 left-0 right-0 h-32 mosque-silhouette"></div>
+    </section>
+    <!-- @END_COMPONENT: HeroCarousel -->
+
+    <!-- About Section -->
+    <!-- @COMPONENT: AboutSection [academy description with visual elements] -->
+    <section class="relative z-10 py-20 bg-islamic-blue-light/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+                    <i class="fas fa-mosque mr-4"></i>
+                    About Our Academy
+                </h3>
+                <div class="max-w-4xl mx-auto">
+                    <p class="text-lg md:text-xl text-gray-200 leading-relaxed mb-8">
+                        At <span class="text-islamic-gold font-semibold">The Spiritual Islamic Academy</span>, 
+                        we offer 24/7 online Qur'an learning with expert male and female teachers. 
+                        Students can start from Noorani Qaida, Tajweed, Hifz, Duas, Kalmas, and more — 
+                        all from the comfort of home.
+                    </p>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mt-12">
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">1000+</div>
+                            <div class="text-islamic-gold">Happy Students</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">50+</div>
+                            <div class="text-islamic-gold">Expert Teachers</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">24/7</div>
+                            <div class="text-islamic-gold">Available Support</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl md:text-4xl font-bold text-islamic-green glow-text mb-2">5+</div>
+                            <div class="text-islamic-gold">Years Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- Services Section -->
+    <!-- @COMPONENT: ServicesSection [grid of educational offerings with icons] -->
+    <section class="relative z-10 py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+                    <i class="fas fa-book-open mr-4"></i>
+                    Our Services
+                </h3>
+                <p class="text-lg text-gray-300 max-w-3xl mx-auto">
+                    Comprehensive Islamic education programs designed for students of all ages and levels
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-quran-quran text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Qur'an with Tajweed</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Learn proper pronunciation and recitation of the Holy Qur'an with certified teachers 
+                            who specialize in Tajweed rules and beautiful recitation.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 2 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-brain text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Hifz Program</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Complete Qur'an memorization program with structured lessons, 
+                            regular revision schedules, and personalized guidance for every student.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 3 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-graduation-cap text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Noorani Qaida</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Perfect foundation course for beginners to learn Arabic letters, 
+                            pronunciation, and basic reading skills before starting the Qur'an.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 4 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-hands-praying text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Duas and Kalimas</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Learn essential daily prayers, supplications, and the six Kalimas 
+                            with proper pronunciation and understanding of their meanings.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 5 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-book text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Islamic Knowledge</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            Comprehensive Islamic studies including Fiqh, Hadith, Islamic history, 
+                            and moral teachings to build strong Islamic character.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Service Card 6 -->
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 transition-all duration-300 hover:border-islamic-green/50 hover:transform hover:scale-105">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-clock text-2xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-4 text-islamic-gold">Flexible Schedule</h4>
+                        <p class="text-gray-300 leading-relaxed">
+                            24/7 availability with male and female teachers to accommodate 
+                            different time zones and busy schedules worldwide.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ServicesSection -->
+
+    <!-- Contact Section -->
+    <!-- @COMPONENT: ContactSection [contact form with Islamic styling] -->
+    <section class="relative z-10 py-20 bg-islamic-blue-light/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-6 text-islamic-green glow-text">
+                        <i class="fas fa-envelope mr-4"></i>
+                        Contact Us
+                    </h3>
+                    <p class="text-lg text-gray-300">
+                        Ready to start your Islamic learning journey? Get in touch with us today!
+                    </p>
+                </div>
+                
+                <div class="bg-islamic-blue-light/80 backdrop-blur-sm border border-islamic-green/20 rounded-xl p-8 md:p-12">
+                    <!-- @FUNCTIONALITY: Contact form should validate inputs and send email notification -->
+                    <form class="space-y-6" data-implementation="Add form validation and email sending functionality">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-islamic-gold mb-2">
+                                    <i class="fas fa-user mr-2"></i>Full Name
+                                </label>
+                                <input type="text" id="name" name="name" required
+                                       class="w-full px-4 py-3 bg-islamic-blue border border-islamic-green/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-islamic-green focus:ring-2 focus:ring-islamic-green/20 transition-all duration-300"
+                                       placeholder="Enter your full name">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-islamic-gold mb-2">
+                                    <i class="fas fa-envelope mr-2"></i>Email Address
+                                </label>
+                                <input type="email" id="email" name="email" required
+                                       class="w-full px-4 py-3 bg-islamic-blue border border-islamic-green/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-islamic-green focus:ring-2 focus:ring-islamic-green/20 transition-all duration-300"
+                                       placeholder="Enter your email address">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-islamic-gold mb-2">
+                                <i class="fas fa-comment mr-2"></i>Message
+                            </label>
+                            <textarea id="message" name="message" rows="6" required
+                                      class="w-full px-4 py-3 bg-islamic-blue border border-islamic-green/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:border-islamic-green focus:ring-2 focus:ring-islamic-green/20 transition-all duration-300 resize-none"
+                                      placeholder="Tell us about your learning goals and any questions you have..."></textarea>
+                        </div>
+                        
+                        <div class="text-center">
+                            <button type="submit" 
+                                    class="bg-islamic-green hover:bg-islamic-green-light text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 glow-text shadow-lg">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-whatsapp text-xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="font-semibold text-islamic-gold mb-2">WhatsApp</h4>
+                        <p class="text-gray-300">+92 334 495 9644</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-clock text-xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="font-semibold text-islamic-gold mb-2">Available</h4>
+                        <p class="text-gray-300">24/7 Support</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-islamic-green/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-globe text-xl text-islamic-green"></i>
+                        </div>
+                        <h4 class="font-semibold text-islamic-gold mb-2">Worldwide</h4>
+                        <p class="text-gray-300">All Time Zones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- Footer -->
+    <!-- @COMPONENT: Footer [academy info and social links] -->
+    <footer class="relative z-10 bg-islamic-blue border-t border-islamic-green/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <!-- Academy Info -->
+                <div class="text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-islamic-green/20 border border-islamic-green rounded-lg flex items-center justify-center">
+                            <i class="fas fa-mosque text-islamic-green"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-islamic-green">
+                            The Spiritual Islamic Academy
+                        </h4>
+                    </div>
+                    <p class="text-sm text-gray-400">
+                        Excellence in Islamic Education<br>
+                        Nurturing Hearts & Minds
+                    </p>
+                </div>
+                
+                <!-- Copyright -->
+                <div class="text-center">
+                    <p class="text-sm text-gray-400">
+                        © 2025 The Spiritual Islamic Academy.<br>
+                        All rights reserved.
+                    </p>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="flex items-center justify-center md:justify-end space-x-4">
+                    <a href="https://wa.me/923344959644" target="_blank" 
+                       class="bg-green-600 hover:bg-green-700 text-white p-3 rounded-full transition-all duration-300 hover:scale-110">
+                        <i class="fab fa-whatsapp text-lg"></i>
+                    </a>
+                    <a href="https://www.instagram.com/spiritualislamicacademy/" target="_blank"
+                       class="bg-pink-600 hover:bg-pink-700 text-white p-3 rounded-full transition-all duration-300 hover:scale-110">
+                        <i class="fab fa-instagram text-lg"></i>
+                    </a>
+                    <a href="https://www.facebook.com/spiritualislamicacademy/" target="_blank"
+                       class="bg-blue-600 hover:bg-blue-700 text-white p-3 rounded-full transition-all duration-300 hover:scale-110">
+                        <i class="fab fa-facebook text-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Islamic Pattern Border -->
+        <div class="h-1 bg-gradient-to-r from-islamic-green via-islamic-gold to-islamic-green"></div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <!-- Floating Action Button -->
+    <div class="fixed bottom-6 right-6 z-30">
+        <a href="https://wa.me/923344959644" target="_blank"
+           class="bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg transition-all duration-300 hover:scale-110 animate-pulse">
+            <i class="fab fa-whatsapp text-2xl"></i>
+        </a>
+    </div>
+
+    <script>
+        (function() {
+            // Hero Carousel Functionality
+            const slides = document.querySelectorAll('.carousel-slide');
+            let currentSlide = 0;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    slide.style.opacity = i === index ? '1' : '0';
+                });
+            }
+
+            function nextSlide() {
+                currentSlide = (currentSlide + 1) % slides.length;
+                showSlide(currentSlide);
+            }
+
+            // Auto-advance slides every 5 seconds
+            setInterval(nextSlide, 5000);
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Form submission handler (placeholder)
+            const contactForm = document.querySelector('form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form submission logic
+                    alert('Thank you for your message! We will contact you soon insha\'Allah.');
+                });
+            }
+
+            // Add loading animation to buttons
+            document.querySelectorAll('button[type="submit"]').forEach(button => {
+                button.addEventListener('click', function() {
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+                    this.disabled = true;
+                    
+                    // Re-enable after 3 seconds (for demo)
+                    setTimeout(() => {
+                        this.innerHTML = originalText;
+                        this.disabled = false;
+                    }, 3000);
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
